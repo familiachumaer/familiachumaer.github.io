@@ -54,6 +54,10 @@ button.copy.ok{background:#1F7A4D}
 .verse{display:block;text-align:right;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:13px;line-height:1.45;color:#5A6080;margin:6px 0 12px}
 .verse b{font-family:Montserrat,system-ui,sans-serif;font-style:normal;font-weight:600;font-size:11px;letter-spacing:.3px}
 .tag + .verse{text-align:center}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 16px}
+.grid2 .card{margin:16px 0 0}
+.sub{background:rgba(255,255,255,.7);border-radius:10px;padding:12px 14px 2px;margin-top:10px}
+.subt{font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#A51931;margin:0 0 6px}
 a.wa{display:block;text-align:center;font-weight:700;background:#1F7A4D;color:#fff;text-decoration:none;border-radius:10px;padding:14px 18px;min-height:44px}
 footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #E3DCCD}
 @media (max-width:480px){header h1{font-size:36px}h2{font-size:26px}.tag{font-size:23px}}
@@ -101,7 +105,7 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
     <h3>Na Tailândia</h3>
     <ul class="list">
       <li><strong>Igreja no povoado:</strong> apoiamos a plantação e a continuidade da Igreja em um povoado no município de Nong Han.<span class="verse">“...edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela.” <b>Mateus 16:18</b></span></li>
-      <li><strong>Light Athletics:</strong> em Udon Thani, a cidade onde moramos, trabalhamos na implantação do projeto Light Athletics. Os missionários desenvolvem relacionamentos com muitos jovens, crianças e adultos e, junto com a Igreja local (TIF), entregam essas vidas na Igreja para que o Espírito Santo as transforme. Deus tem movido corações e vidas têm sido transformadas.<span class="verse">“Fiz-me tudo para com todos, com o fim de, por todos os modos, salvar alguns.” <b>1 Coríntios 9:22</b></span></li>
+      <li><strong>Lights Athletics:</strong> em Udon Thani, a cidade onde moramos, trabalhamos na implantação do projeto Lights Athletics. Os missionários desenvolvem relacionamentos com muitos jovens, crianças e adultos e, junto com a Igreja local (TIF), entregam essas vidas na Igreja para que o Espírito Santo as transforme. Deus tem movido corações e vidas têm sido transformadas.<span class="verse">“Fiz-me tudo para com todos, com o fim de, por todos os modos, salvar alguns.” <b>1 Coríntios 9:22</b></span></li>
       <li><strong>Evangelismo:</strong> junto com outros missionários, levamos o Evangelho a lugares onde não há cristãos. O Senhor tem alcançado muitas vidas e muitas células têm sido plantadas.<span class="verse">“...esforçando-me deste modo por pregar o evangelho, não onde Cristo já fora anunciado...” <b>Romanos 15:20</b></span></li>
     </ul>
   </div>
@@ -120,47 +124,64 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
   <div class="kicker">Ore conosco</div>
   <h2>Motivos de oração</h2>
   <span class="verse">“Muito pode, por sua eficácia, a súplica do justo.” <b>Tiago 5:16</b></span>
-
-  <h3>Pela família</h3>
-  <ul class="list">
-    <li>Saúde física e emocional.<span class="verse">“Amado, acima de tudo, faço votos por tua prosperidade e saúde, assim como é próspera a tua alma.” <b>3 João 1:2</b></span></li>
-    <li>Visão e sabedoria.<span class="verse">“Se, porém, algum de vós necessita de sabedoria, peça-a a Deus...” <b>Tiago 1:5</b></span></li>
-    <li>Provisão: como estrangeiros, temos muitas despesas para manter os vistos, a escola dos nossos filhos e todas as despesas da família.<span class="verse">“E o meu Deus, segundo a sua riqueza em glória, há de suprir, em Cristo Jesus, cada uma de vossas necessidades.” <b>Filipenses 4:19</b></span></li>
-  </ul>
-
-  <h3>Pela missão</h3>
-  <ul class="list">
-    <li>Que o Espírito Santo tenha liberdade para tocar todos os corações com quem temos a oportunidade de nos relacionar.<span class="verse">“Não por força nem por poder, mas pelo meu Espírito, diz o Senhor dos Exércitos.” <b>Zacarias 4:6</b></span></li>
-    <li>Que o Senhor fortaleça as famílias missionárias que estão à frente do trabalho.<span class="verse">“...os que esperam no Senhor renovam as suas forças...” <b>Isaías 40:31</b></span></li>
-    <li>Que o Senhor derrame todo o sustento necessário para que possamos avançar.</li>
-  </ul>
-
-  <div class="card">
-    <h3>Necessidades na Tailândia</h3>
-    <ul class="list">
-      <li>Adquirir uma caminhonete.</li>
-      <li>Sustento mensal para manter os compromissos contínuos.</li>
-      <li>Suporte para sustentar obreiros nativos.</li>
-    </ul>
+  <div class="grid2">
+    <div class="card">
+      <h3>Pela família</h3>
+      <ul class="list">
+        <li>Saúde física e emocional.<span class="verse">“...faço votos por tua prosperidade e saúde, assim como é próspera a tua alma.” <b>3 João 1:2</b></span></li>
+        <li>Visão e sabedoria.<span class="verse">“Se, porém, algum de vós necessita de sabedoria, peça-a a Deus...” <b>Tiago 1:5</b></span></li>
+        <li>Provisão: como estrangeiros, temos muitas despesas com vistos, escola dos filhos e despesas da família.<span class="verse">“...há de suprir, em Cristo Jesus, cada uma de vossas necessidades.” <b>Filipenses 4:19</b></span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Em tudo</h3>
+      <ul class="list">
+        <li>Capacitação no Espírito Santo, porque cremos que os sinais acompanharão aqueles que crerem.<span class="verse">“Estes sinais hão de acompanhar aqueles que creem...” <b>Marcos 16:17</b></span></li>
+        <li>Que o Espírito Santo tenha liberdade para tocar todos os corações com quem nos relacionamos.<span class="verse">“Não por força nem por poder, mas pelo meu Espírito, diz o Senhor dos Exércitos.” <b>Zacarias 4:6</b></span></li>
+      </ul>
+    </div>
+    <div class="card th">
+      <h3>Pela missão na Tailândia</h3>
+      <ul class="list">
+        <li>Pela Igreja no povoado, em Nong Han.<span class="verse">“...edificarei a minha igreja, e as portas do inferno não prevalecerão contra ela.” <b>Mateus 16:18</b></span></li>
+        <li>Pela Lights Athletics, que é uma plataforma para que muitos possam gerar relacionamento e ser conduzidos a Jesus Cristo, e pela TIF, a Igreja local.<span class="verse">“Fiz-me tudo para com todos, com o fim de, por todos os modos, salvar alguns.” <b>1 Coríntios 9:22</b></span></li>
+        <li>Pelas famílias dos obreiros e dos missionários, nativos e estrangeiros, que têm se dedicado a essas obras.<span class="verse">“...os que esperam no Senhor renovam as suas forças...” <b>Isaías 40:31</b></span></li>
+      </ul>
+    </div>
+    <div class="card la">
+      <h3>Pela missão em Laos</h3>
+      <ul class="list">
+        <li>Pela base missionária.</li>
+        <li>Pelos trabalhos realizados: temos uma família de obreiros nativos e um obreiro nativo solteiro. Ore por eles e cubra-os em oração.</li>
+        <li>Pelas cerca de 40 crianças e jovens que vão à base todos os dias.</li>
+        <li>Pela Igreja que vive uma realidade de perseguição.</li>
+      </ul>
+      <span class="verse">“Alarga o espaço da tua tenda; estenda-se o toldo da tua habitação, e não o impeças; alonga as tuas cordas e firma bem as tuas estacas.” <b>Isaías 54:2</b></span>
+    </div>
   </div>
 
   <div class="card">
-    <h3>Necessidades em Laos</h3>
-    <ul class="list">
-      <li>Trocar o carro de um obreiro.</li>
-      <li>Fazer algumas reformas na base missionária.</li>
-      <li>Sustento mensal para honrar e sustentar os obreiros nativos, a alimentação das crianças, necessidades como roupas e medicamentos, e as despesas da base missionária.</li>
-    </ul>
+    <h3>Necessidades físicas</h3>
+    <div class="grid2" style="margin-top:4px">
+      <div class="sub"><p class="subt">Tailândia</p><ul class="list">
+        <li>Adquirir uma caminhonete.</li>
+        <li>Sustento mensal para os compromissos contínuos.</li>
+        <li>Suporte para sustentar obreiros nativos.</li></ul></div>
+      <div class="sub"><p class="subt">Laos</p><ul class="list">
+        <li>Trocar o carro de um obreiro.</li>
+        <li>Reformas na base missionária.</li>
+        <li>Sustento mensal: obreiros nativos, alimentação das crianças, roupas, medicamentos e despesas da base.</li></ul></div>
+    </div>
     <span class="verse">“Deus pode fazer-vos abundar em toda graça...” <b>2 Coríntios 9:8</b></span>
   </div>
 
-  <div class="card" style="background:#FFF4F5;border-color:#F1C9CF">
-    <h3>Pedidos especiais por Laos</h3>
-    <ul class="list">
-      <li><strong>Viagem missionária:</strong> faremos uma viagem em meio às Igrejas perseguidas. É uma viagem perigosa e precisamos de cobertura de Oração.<span class="verse">“O Senhor guardará a tua saída e a tua entrada, desde agora e para sempre.” <b>Salmos 121:8</b></span></li>
-      <li><strong>Material bíblico infantil:</strong> Laos praticamente não tem esse tipo de material. Deus colocou em nosso coração preparar, publicar e imprimir, de forma autônoma, materiais de discipulado para crianças de 6 a 11 anos e de 12 a 17 anos, e ofertá-los às Igrejas perseguidas. Precisamos de recursos para a impressão.<span class="verse">“Ensina a criança no caminho em que deve andar, e, ainda quando for velho, não se desviará dele.” <b>Provérbios 22:6</b></span></li>
-    </ul>
-  </div>
+    <div class="card" style="background:rgba(255,244,245,.8);border-color:#F1C9CF">
+      <h3 style="color:#A51931">Pedidos especiais por Laos</h3>
+      <ul class="list">
+        <li><strong>Viagem missionária:</strong> uma viagem em meio às Igrejas perseguidas. É uma viagem perigosa e precisamos de cobertura de Oração.<span class="verse">“O Senhor guardará a tua saída e a tua entrada, desde agora e para sempre.” <b>Salmos 121:8</b></span></li>
+        <li><strong>Material bíblico infantil:</strong> Laos praticamente não tem esse tipo de material. Deus colocou em nosso coração preparar, publicar e imprimir materiais de discipulado para crianças de 6 a 11 e de 12 a 17 anos, e ofertá-los às Igrejas perseguidas. Precisamos de recursos para a impressão.<span class="verse">“Ensina a criança no caminho em que deve andar, e, ainda quando for velho, não se desviará dele.” <b>Provérbios 22:6</b></span></li>
+      </ul>
+    </div>
 </section>
 
 <section id="contribua">
