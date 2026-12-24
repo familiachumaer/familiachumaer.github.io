@@ -13,7 +13,7 @@
 :root{--navy:#1E2A5A;--red:#A51931;--ink:#1B2340;--muted:#4A5272;--line:#DDE1EA;--soft:#F5F6FA}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Montserrat,system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:17px}
+body{margin:0;font-family:Montserrat,system-ui,-apple-system,sans-serif;color:var(--ink);background:#F6F1E7;line-height:1.65;font-size:17px}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
 h1,h2,h3{font-family:'Playfair Display',Georgia,serif;color:var(--navy);line-height:1.2;margin:0}
 h2{font-size:30px;margin-bottom:6px}
@@ -26,9 +26,9 @@ header img{width:100%;max-width:640px;border-radius:14px;display:block;margin:0 
 header h1{font-size:44px;margin-top:22px}
 .bar{width:72px;height:4px;background:var(--red);border-radius:2px;margin:14px auto}
 .names{font-weight:600;font-size:18px;margin:0 0 6px}
-.tag{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;font-size:24px;color:var(--navy);margin:10px 0 0}
+.tag{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:28px;line-height:1.25;color:var(--navy);margin:18px 0 0;padding:22px 18px;border-radius:14px;text-align:center;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),linear-gradient(to bottom,rgba(165,25,49,.30) 0 16.6%,rgba(255,255,255,.6) 16.6% 33.3%,rgba(45,42,74,.30) 33.3% 66.6%,rgba(255,255,255,.6) 66.6% 83.3%,rgba(165,25,49,.30) 83.3%)}
 nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:22px 0 6px}
-nav a{display:inline-block;padding:10px 16px;border:1px solid var(--line);border-radius:999px;color:var(--navy);text-decoration:none;font-weight:600;font-size:14px;min-height:44px;line-height:22px}
+nav a{display:inline-block;padding:10px 16px;border:1px solid var(--navy);border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:14px;min-height:44px;line-height:22px}
 nav a.cta{background:var(--red);border-color:var(--red);color:#fff}
 section{padding:40px 0 10px}
 .kicker{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--red);text-transform:uppercase;margin-bottom:6px}
@@ -36,21 +36,24 @@ section{padding:40px 0 10px}
 .timeline li{position:relative;padding:0 0 22px 22px}
 .timeline li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
 .timeline .when{font-weight:700;color:var(--navy);display:block}
-.card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:20px 20px 8px;margin:16px 0}
+.card{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);box-shadow:0 6px 18px rgba(30,42,90,.08);border-radius:14px;padding:20px 20px 8px;margin:16px 0}
 .card h3{margin-top:0}
 ul.list{margin:0 0 14px;padding-left:20px}
 ul.list li{margin-bottom:6px}
 .note{background:#FFF4F5;border:1px solid #F1C9CF;border-radius:12px;padding:14px 16px;font-size:15.5px}
 .pix{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:20px}
-.pixbox{border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center;background:#fff;box-shadow:0 6px 18px rgba(30,42,90,.08)}
-.pixbox img{width:200px;height:200px;image-rendering:pixelated}
+.pixbox{border:1px solid rgba(255,255,255,.9);border-radius:14px;padding:20px;text-align:center;background:rgba(255,255,255,.62);box-shadow:0 6px 18px rgba(30,42,90,.08)}
+.pixbox img{width:200px;height:200px;image-rendering:pixelated;background:#fff;padding:8px;border-radius:8px}
+.hint{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;color:var(--muted);margin:14px 0 0}
+.card.th{background:linear-gradient(rgba(255,255,255,.74),rgba(255,255,255,.74)),linear-gradient(to bottom,rgba(165,25,49,.35) 0 16.6%,#fff 16.6% 33.3%,rgba(45,42,74,.35) 33.3% 66.6%,#fff 66.6% 83.3%,rgba(165,25,49,.35) 83.3%)}
+.card.la{background:linear-gradient(rgba(255,255,255,.74),rgba(255,255,255,.74)),radial-gradient(circle at 50% 50%,#fff 0 46px,transparent 47px),linear-gradient(to bottom,rgba(206,17,38,.35) 0 25%,rgba(0,40,104,.35) 25% 75%,rgba(206,17,38,.35) 75%)}
 .pixbox h3{margin:10px 0 4px}
 .pixbox p{font-size:14px;color:var(--muted)}
 button.copy{font:inherit;font-weight:700;font-size:15px;background:var(--navy);color:#fff;border:0;border-radius:10px;padding:12px 18px;min-height:44px;cursor:pointer;width:100%}
 button.copy.ok{background:#1F7A4D}
 a.wa{display:block;text-align:center;font-weight:700;background:#1F7A4D;color:#fff;text-decoration:none;border-radius:10px;padding:14px 18px;min-height:44px}
-footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
-@media (max-width:480px){header h1{font-size:36px}h2{font-size:26px}.tag{font-size:21px}}
+footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #E3DCCD}
+@media (max-width:480px){header h1{font-size:36px}h2{font-size:26px}.tag{font-size:23px}}
 </style>
 </head>
 <body>
@@ -64,8 +67,8 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
   <p class="tag">Servimos ao Senhor na Tailândia e em Laos</p>
   <nav aria-label="Seções">
     <a href="#historia">Nossa história</a>
-    <a href="#hoje">O trabalho hoje</a>
     <a href="#oracao">Motivos de oração</a>
+    <a href="#hoje">O trabalho hoje</a>
     <a href="#contato">Contato</a>
     <a class="cta" href="#contribua">Contribua</a>
   </nav>
@@ -89,7 +92,7 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
   <div class="kicker">O trabalho hoje</div>
   <h2>Tailândia e Laos</h2>
 
-  <div class="card">
+  <div class="card th">
     <h3>Na Tailândia</h3>
     <ul class="list">
       <li><strong>Igreja no povoado:</strong> apoiamos a plantação e a continuidade da Igreja em um povoado no município de Nong Han.</li>
@@ -98,7 +101,7 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
     </ul>
   </div>
 
-  <div class="card">
+  <div class="card la">
     <h3>Em Laos</h3>
     <p>Temos uma base missionária com uma família de obreiros nativos e um obreiro nativo solteiro. Cerca de 40 crianças e jovens vão à base todos os dias, onde têm futebol, violão, discipulado e alimentação. Através disso, oramos para alcançar cada um deles.</p>
     <p class="note">É importante lembrar que, em Laos, a Igreja vive uma realidade de perseguição.</p>
@@ -155,6 +158,7 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
   <div class="kicker">Faça parte</div>
   <h2>Contribua para essa missão</h2>
   <p>Você pode contribuir pelo Pix. Pelo celular, toque em <strong>Copiar código Pix</strong> e cole no app do seu banco, na opção <strong>Pix Copia e Cola</strong>.</p>
+  <p class="hint"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A5272" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"></path><circle cx="12" cy="13.5" r="3.5"></circle></svg>Em outro aparelho, aponte a câmera para o QR Code.</p>
   <div class="pix">
     <div class="pixbox">
       <img src="data:image/png;base64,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9TcyIhsKc7RE/bWMzWqolllwmRRXQrWSydZkvO3q3HHz6JxH5zw659E5z97O62Jo8lUzz7KxVCV3j54hWF3YrAeXl+/3r+MoSWz5bn32PP/2V76xt/M16JxH5zw659E5j855Vjr/9HuP6mrXVFhHTLKdFXELcXBuA53q6sZO0UJ7nPNrS7/vlfea1+bROY/OeXTOo/MFDPs5c3/osF2gzLRN021X+HaeYyjRNhTNDbpO8n7fPDrn0TmPznl0zqNznpXOf47XMkAborR82faK73rAX7NqnwivPutKfryt57GClfea1+bROY/OeXTOo3OeWA+dKWufuZ+z3RWaHUevrqE1VstF0fe5Hlpoe4rmDgX7va/C3xiPznl0zqNzHp3zrHTexGttDlpGZNemzjP6ilIeNQ4rh4wdDM7jomJH9I+vu0Jr8Q/z15Z+3yvvNa/No3MenfPonEfnC2i7FSTdNtCpL2ghDhnezfO1q6DxiTbPzfy1Bfgb49E5j855dM6jc56Vzo9hVg3ktXLcXptH5zw659E5j855dM6jcx6d8+icR+c8OufROc+uzv8GftShCQfh+OYAAAAASUVORK5CYII=" alt="QR code Pix da família">
@@ -163,7 +167,7 @@ footer{margin-top:40px;padding:28px 0 36px;text-align:center;color:var(--muted);
       <button class="copy" type="button" data-pix="00020126550014br.gov.bcb.pix0111217972198630218Oferta Missionaria5204000053039865802BR5922FABIO HENRIQUE CHUMAER6009SAO PAULO62070503***630470F3">Copiar código Pix</button>
     </div>
     <div class="pixbox">
-      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAagAAAGoAQAAAAA7yUxtAAAEUUlEQVR4Xu1c227qQAxMKv7/l/doLt5dUCud5gHTaLa0QEpF2Knt8djOOY4L6+vC3xz5q6eVPdzXXXfjGGVg4xgHfvC+7rZ7Hcca46678fmf64H9BwgnbuMY5zhww/OhY7jh4fbKz/9cdz1D4EVsBNs5gA2B42GBBLiEmF552934UyifwElQDT4hVsCJXnK6w+D1sppQBjb0gDSnsiUZme2qVtMZ/mLd9QzpD00kGLt2fASdwppe5FfedTc+/3M980P5wp+/wg+/W+9E+Vz5cjlBEEOSRBJFWha/t8z6nWeY93rJK084wfMUHqYWiGMMZmKGA5CZ8+Nw9vBlDy+s63vIBMvWA1hoS2MAJCfRNDUmZDC94PW8ru/87xfdnj2eQLEj3J+RZxRW+P07zzDv9Y0tCzKAREZf38DIjnJl1PGHjfal/17IGs6NLWQoTaZVMX02opY88j/fGb8ICO0LcUySFDVDqogzVy7Liz9stK9NadokJ7GPpdTrVxLvsWJfrfYFyzJaM8kqsOgLy1+aeMQfduJFuE4lxmTtphuKbDIz8ZGTK/6w0R8+mBNPwzkGkBNoVuvlCpfckfyrE68vYkFmoQoyKbxTZqbOoPjSppSdgYIkfnXFL6NEiZdkAkcWv5ikQ27SalX4Rhtej0LE5WNZkuXd2bBR4qJ14NhXG17wbOUNq0dDz5V6rbyZT0FLom808g3mydailCdLi1K7RnXiVD5dxxK/uuIX68ur9LXpunxI/Ain+AbrzSN4teEFfrg3Q7HnRnFLIKloqb6bapEKXp14LYlQlcnqjlr6VNFEopf8qzN+ib3LoErceDqyN/06dw6f77MvxC+EJokcFjYEnFqiqoeDibKJSfxhqz9kTZKkEGWw4oZs2pB2OB2icQxerXi5gU15lzlhMQ5kXGpK1AMpHOHzXXyeOy8kyALVy6bUWD7RZEOHTU6CVxde0OfVHrXPM3jmQXTeSm+J9nCOwasLL0m8XvXQ0u4+DWbu6AJz8OrCSzvPIn8VTeQWrWXsvNENiNEPG/l8Ke5yhyo118TXbB6tib1pibGvRvuCJKhqpeRd9raxbMnCspNkNwto8jJ4deElvbeq/y78O0s2dXTf/H40eHXhJVWj3KAVXp3MKqLY4NwOEH7YGL9Yr1zzJ5tr1CwRycgiGvKWsa82+/K8+WoQ3eqUW0+2VcQasIw/7PKHQoqKvHi8aYfF3yIhEym9Onh14cV65dTjl9oLH+nem1kI80RY+tl645e6ducc0ZzR8+geDUqNNyYiiV+98aso4urF9riDa2Pq7/AlAhjV4g+7/OF+fRtWTJwja5So6P68uI1X8OrCa9t5ivS+UFQRQRXFZubMkBZ/2OwPa4FjqIGtOkersExrq2tIJV9uxIv2VQxxXd3GHW3sboOBlXzoxrb4wy5/yH4bvbn7a2qQWVNEaxDdg2BEMnh14bVfteb/V/Dqwis7/7d2/h8V+ne5k0Hs/wAAAABJRU5ErkJggg==" alt="QR code Pix da missão" >
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAagAAAGoAQAAAAA7yUxtAAAEUUlEQVR4Xu1c227qQAxMKv7/l/doLt5dUCud5gHTaLa0QEpF2Knt8djOOY4L6+vC3xz5q6eVPdzXXXfjGGVg4xgHfvC+7rZ7Hcca46678fmf64H9BwgnbuMY5zhww/OhY7jh4fbKz/9cdz1D4EVsBNs5gA2B42GBBLiEmF552934UyifwElQDT4hVsCJXnK6w+D1sppQBjb0gDSnsiUZme2qVtMZ/mLd9QzpD00kGLt2fASdwppe5FfedTc+/3M980P5wp+/wg+/W+9E+Vz5cjlBEEOSRBJFWha/t8z6nWeY93rJK084wfMUHqYWiGMMZmKGA5CZ8+Nw9vBlDy+s63vIBMvWA1hoS2MAJCfRNDUmZDC94PW8ru/87xfdnj2eQLEj3J+RZxRW+P07zzDv9Y0tCzKAREZf38DIjnJl1PGHjfal/17IGs6NLWQoTaZVMX02opY88j/fGb8ICO0LcUySFDVDqogzVy7Liz9stK9NadokJ7GPpdTrVxLvsWJfrfYFyzJaM8kqsOgLy1+aeMQfduJFuE4lxmTtphuKbDIz8ZGTK/6w0R8+mBNPwzkGkBNoVuvlCpfckfyrE68vYkFmoQoyKbxTZqbOoPjSppSdgYIkfnXFL6NEiZdkAkcWv5ikQ27SalX4Rhtej0LE5WNZkuXd2bBR4qJ14NhXG17wbOUNq0dDz5V6rbyZT0FLom808g3mydailCdLi1K7RnXiVD5dxxK/uuIX68ur9LXpunxI/Ain+AbrzSN4teEFfrg3Q7HnRnFLIKloqb6bapEKXp14LYlQlcnqjlr6VNFEopf8qzN+ib3LoErceDqyN/06dw6f77MvxC+EJokcFjYEnFqiqoeDibKJSfxhqz9kTZKkEGWw4oZs2pB2OB2icQxerXi5gU15lzlhMQ5kXGpK1AMpHOHzXXyeOy8kyALVy6bUWD7RZEOHTU6CVxde0OfVHrXPM3jmQXTeSm+J9nCOwasLL0m8XvXQ0u4+DWbu6AJz8OrCSzvPIn8VTeQWrWXsvNENiNEPG/l8Ke5yhyo118TXbB6tib1pibGvRvuCJKhqpeRd9raxbMnCspNkNwto8jJ4deElvbeq/y78O0s2dXTf/H40eHXhJVWj3KAVXp3MKqLY4NwOEH7YGL9Yr1zzJ5tr1CwRycgiGvKWsa82+/K8+WoQ3eqUW0+2VcQasIw/7PKHQoqKvHi8aYfF3yIhEym9Onh14cV65dTjl9oLH+nem1kI80RY+tl645e6ducc0ZzR8+geDUqNNyYiiV+98aso4urF9riDa2Pq7/AlAhjV4g+7/OF+fRtWTJwja5So6P68uI1X8OrCa9t5ivS+UFQRQRXFZubMkBZ/2OwPa4FjqIGtOkersExrq2tIJV9uxIv2VQxxXd3GHW3sboOBlXzoxrb4wy5/yH4bvbn7a2qQWVNEaxDdg2BEMnh14bVfteb/V/Dqwis7/7d2/h8V+ne5k0Hs/wAAAABJRU5ErkJggg==" alt="QR code Pix da missão">
       <h3>Missão</h3>
       <p>Projetos na Tailândia e em Laos</p>
       <button class="copy" type="button" data-pix="00020126570014BR.GOV.BCB.PIX0125vanguardmission@gmail.com0206Doacao5204000053039865802BR5922FABIO HENRIQUE CHUMAER6009SAO PAULO622605226PZUZYnJYo9au7HyNgFfpC6304D945">Copiar código Pix</button>
